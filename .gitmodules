@@ -1,0 +1,3 @@
+[submodule "leaf_submodule"]
+	path = leaf_submodule
+	url = https://github.com/tipi-build/unit-test-project-submodule-submodule-deeper_submodule-leaf.git
